@@ -1,0 +1,58 @@
+:root{
+  --blue:#0b2545;
+  --accent:#25d366;
+  --card-bg:#ffffff;
+  --muted:#6b7280;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f9;font-family:Roboto,Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
+
+/* Card (mobile-first) */
+.card{
+  width:360px;
+  background:var(--card-bg);
+  border-radius:var(--radius);
+  box-shadow:0 8px 30px rgba(12,32,63,0.12);
+  overflow:hidden;
+  text-align:left;
+}
+
+.card-header{padding:18px 20px;border-bottom:1px solid #eef2f6;display:flex;align-items:center;gap:12px}
+.logo{
+  width:48px;height:48px;background:var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px
+}
+.brand{color:var(--blue)}
+.brand h1{margin:0;font-size:16px;letter-spacing:0.2px}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}
+
+.hero{padding:18px 20px;display:flex;gap:14px;align-items:center}
+.hero .text{flex:1}
+.hero h2{color:var(--blue);margin:0 0 6px;font-size:20px}
+.hero p{margin:0;color:var(--muted);font-size:13px}
+.whatsapp-btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;padding:12px 14px;border-radius:10px;margin-top:12px;text-decoration:none;font-weight:700}
+.hero img{width:110px;border-radius:10px;object-fit:cover}
+
+.services{padding:14px 20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.service{display:flex;gap:10px;align-items:center;background:#f6f8fb;padding:10px;border-radius:10px}
+.service .ico{width:40px;height:40px;border-radius:8px;background:#e9f2ff;display:flex;align-items:center;justify-content:center;color:var(--blue);font-weight:700}
+.service p{margin:0;font-size:13px;color:var(--blue)}
+
+.testimonial{padding:12px 20px;border-top:1px dashed #eef2f6;color:var(--blue);font-style:italic}
+.testimonial small{display:block;color:var(--muted);font-style:normal;margin-top:6px}
+
+.card-footer{padding:12px 20px;background:#fbfdff;border-top:1px solid #eef2f6;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hours{font-size:13px;color:var(--muted)}
+.contact{display:flex;align-items:center;gap:10px}
+.contact a{color:var(--blue);font-weight:700;text-decoration:none}
+
+/* Desktop wider */
+@media(min-width:900px){
+  .card{width:720px;display:grid;grid-template-columns:1fr 1fr}
+  .card-header{grid-column:1/-1}
+  .hero{flex-direction:column;align-items:flex-start;padding:28px}
+  .hero img{width:260px;height:260px;border-radius:18px;align-self:center}
+  .services{grid-column:1/2;padding:28px}
+  .testimonial{padding:24px}
+  .card-footer{grid-column:1/-1;padding:20px 28px}
+}
